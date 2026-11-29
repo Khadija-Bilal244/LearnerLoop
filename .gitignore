@@ -41,4 +41,5 @@ Desktop.ini
 *.ckpt
 *.onnx
 *.safetensors
-/models/**/pretrained/
+/models/**/pretrained/*
+!/models/**/pretrained/NOTICE.md
