@@ -1,0 +1,77 @@
+# 4-class ENGAGEMENT on DAiSEE (0 very low, 1 low, 2 high, 3 very high).
+# Boredom / Confusion / Frustration columns are read only to be ignored.
+seed: 42
+device: auto
+deterministic: false     # cuDNN autotune on; set true for bit-exact repeats (slower)
+
+data:
+  root: data/DAiSEE              # contains DataSet/{Train,Validation,Test} and Labels/
+  frames_dir: data/frames        # face crops written by extract_frames.py
+  manifest: data/manifest.csv
+  extract_frames: 16             # frames sampled uniformly from each 10 s clip
+  num_frames: 4                  # frames the model sees = frames the app sends per 10 s window
+  eval_num_frames: [4, 16]       # evaluation is reported for both
+  image_size: 224
+  min_face_ratio: 0.5            # clips where < 50% of sampled frames have a face are "no-face"
+  drop_noface_train: true        # never train on clips without a usable face
+
+face:
+  backend: haar                  # haar (bundled with OpenCV) | yunet (needs model file, more accurate)
+  yunet_model: null              # path to face_detection_yunet_2023mar.onnx
+  margin: 0.25                   # extra context around the face box
+  min_size: 40
+  # quality rules (also used by the live service)
+  min_brightness: 40
+  max_brightness: 225
+  min_sharpness: 15.0            # variance of Laplacian on the face crop
+
+model:
+  backbone: resnet18             # resnet18 | enet_b0_affectnet (face-expression weights) | enet_b0_imagenet
+  pretrained: true               # resnet18/enet_b0_imagenet download automatically;
+                                 # enet_b0_affectnet: python scripts/get_face_weights.py
+  weights_path: null             # default pretrained/hsemotion_enet_b0.pt
+  head: softmax                  # softmax (4 logits) | corn (3 ordinal logits; needs train.loss=corn)
+  temporal: tcn                  # tcn | gru | mean
+  feat_dim: 256
+  tcn_channels: [256, 256]
+  tcn_kernel: 3
+  gru_hidden: 256
+  dropout: 0.3
+
+train:
+  batch_size: 16
+  num_workers: 4
+  amp: true
+  loss: ce                       # ce | focal | gce | sce | corn   (gce/sce are robust to noisy labels)
+  class_weights: inv_sqrt        # none | inv | inv_sqrt   (computed from TRAIN labels only)
+  focal_gamma: 2.0
+  gce_q: 0.7
+  sce_alpha: 0.5
+  sce_beta: 1.0
+  label_smoothing: 0.05          # used by ce / focal / sce
+  label_weights: null            # data/label_weights.csv from clean_labels.py (training clips only)
+  ema_decay: null                # e.g. 0.999: validate and save an exponential moving average of the weights
+  sampler: none                  # none | balanced  (WeightedRandomSampler)
+  select_metric: macro_f1        # model selection on VALIDATION only
+  grad_clip: 5.0
+  stage1: {epochs: 8, lr: 0.001, weight_decay: 0.0001}               # backbone frozen
+  stage2: {epochs: 15, lr: 0.0003, backbone_lr: 0.00003, weight_decay: 0.0001,
+           unfreeze: auto}       # auto = last blocks of the chosen backbone, or a list such as [layer4]
+  patience: 5
+
+augment:                          # TRAIN ONLY; the same transform is applied to every frame of a clip
+  hflip: 0.5
+  crop_scale: [0.85, 1.0]
+  brightness: 0.25
+  contrast: 0.25
+  saturation: 0.15
+  rotation: 8
+
+inference:
+  confidence_threshold: 0.55     # FROZEN (pre-registered in the report); calibration only reports it
+  temperature: 1.0               # replaced by the value fitted on validation (evaluate_engagement.py)
+
+output:
+  checkpoint_dir: checkpoints
+  results_dir: results
+  model_version: eng-1.0.0

@@ -1,0 +1,10 @@
+run,backbone,temporal,loss,label_weights,ema,best_epoch,val_accuracy,val_macro_f1,val_balanced_accuracy,val_nll,val_quadratic_kappa
+A_resnet18_ce,resnet18,tcn,ce,False,False,6,0.5234,0.2556,0.2717,1.0582,0.0978
+B_enetImageNet_ce,enet_b0_imagenet,tcn,ce,False,False,10,0.5227,0.274,0.2891,0.9881,0.1509
+C_enetAffectNet_ce,enet_b0_affectnet,tcn,ce,False,False,10,0.5675,0.3331,0.3312,0.9721,0.2477
+D_C_plus_sce,enet_b0_affectnet,tcn,sce,False,False,9,0.5836,0.2924,0.3095,1.3593,0.2046
+E_C_plus_gce,enet_b0_affectnet,tcn,gce,False,False,9,0.5829,0.3204,0.3242,1.5636,0.2151
+F_C_plus_corn,enet_b0_affectnet,tcn,corn,False,False,5,0.536,0.3439,0.3592,1.0345,0.2152
+G_D_plus_cleaning,enet_b0_affectnet,tcn,sce,True,False,4,0.5717,0.3101,0.3215,1.5051,0.1917
+H_G_plus_ema,enet_b0_affectnet,tcn,sce,True,True,4,0.5801,0.2895,0.306,1.3872,0.2019
+I_H_gru,enet_b0_affectnet,gru,sce,True,True,9,0.5759,0.3217,0.3253,1.3149,0.2112

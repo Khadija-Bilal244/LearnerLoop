@@ -1,0 +1,7 @@
+node_modules
+dist
+.env
+coverage
+.ferret-data
+state.json
+*.log

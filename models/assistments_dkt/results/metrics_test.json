@@ -1,0 +1,129 @@
+{
+  "split": "test",
+  "checkpoint_epoch": 28,
+  "checkpoint_val_auc": 0.7405791842325962,
+  "model_version": "dkt-1.0.0",
+  "dkt": {
+    "n": 24354,
+    "auc": 0.7595678489911201,
+    "pr_auc": 0.8331465502234985,
+    "accuracy": 0.7381128356738113,
+    "log_loss": 0.5380891705978524,
+    "brier": 0.17955277089009686,
+    "ece": 0.0085217317449564,
+    "majority_baseline_acc": 0.651063480331773,
+    "confusion": {
+      "tn": 3595,
+      "fp": 4903,
+      "fn": 1475,
+      "tp": 14381
+    },
+    "calibration": [
+      {
+        "bin": 0,
+        "lo": 0.0,
+        "hi": 0.1,
+        "n": 470,
+        "mean_pred": 0.0556,
+        "frac_correct": 0.0511
+      },
+      {
+        "bin": 1,
+        "lo": 0.1,
+        "hi": 0.2,
+        "n": 848,
+        "mean_pred": 0.1446,
+        "frac_correct": 0.112
+      },
+      {
+        "bin": 2,
+        "lo": 0.2,
+        "hi": 0.30000000000000004,
+        "n": 841,
+        "mean_pred": 0.2529,
+        "frac_correct": 0.2497
+      },
+      {
+        "bin": 3,
+        "lo": 0.30000000000000004,
+        "hi": 0.4,
+        "n": 1201,
+        "mean_pred": 0.3541,
+        "frac_correct": 0.3522
+      },
+      {
+        "bin": 4,
+        "lo": 0.4,
+        "hi": 0.5,
+        "n": 1710,
+        "mean_pred": 0.4536,
+        "frac_correct": 0.4228
+      },
+      {
+        "bin": 5,
+        "lo": 0.5,
+        "hi": 0.6000000000000001,
+        "n": 2652,
+        "mean_pred": 0.5515,
+        "frac_correct": 0.549
+      },
+      {
+        "bin": 6,
+        "lo": 0.6000000000000001,
+        "hi": 0.7000000000000001,
+        "n": 3757,
+        "mean_pred": 0.6531,
+        "frac_correct": 0.6582
+      },
+      {
+        "bin": 7,
+        "lo": 0.7000000000000001,
+        "hi": 0.8,
+        "n": 5513,
+        "mean_pred": 0.7519,
+        "frac_correct": 0.7573
+      },
+      {
+        "bin": 8,
+        "lo": 0.8,
+        "hi": 0.9,
+        "n": 5896,
+        "mean_pred": 0.8448,
+        "frac_correct": 0.8392
+      },
+      {
+        "bin": 9,
+        "lo": 0.9,
+        "hi": 1.0,
+        "n": 1466,
+        "mean_pred": 0.928,
+        "frac_correct": 0.9065
+      }
+    ]
+  },
+  "logistic_baseline": {
+    "n": 24354,
+    "auc": 0.7302940700536412,
+    "pr_auc": 0.8124895257403666,
+    "accuracy": 0.7201691713886836,
+    "log_loss": 0.5623951052751975,
+    "brier": 0.18967168753265237,
+    "ece": 0.012035766213189776,
+    "majority_baseline_acc": 0.651063480331773,
+    "confusion": {
+      "tn": 3095,
+      "fp": 5403,
+      "fn": 1412,
+      "tp": 14444
+    }
+  },
+  "environment": {
+    "python": "3.12.4",
+    "torch": "2.5.1+cu121",
+    "cuda_available": true,
+    "platform": "Windows-11-10.0.22621-SP0",
+    "cuda": "12.1",
+    "gpu": "NVIDIA RTX A4000",
+    "gpu_count": 1
+  }
+}

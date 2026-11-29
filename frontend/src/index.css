@@ -1,0 +1,119 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  html {
+    -webkit-text-size-adjust: 100%;
+  }
+  body {
+    @apply bg-paper font-sans text-ink antialiased;
+    font-size: 16px;
+    line-height: 1.55;
+    font-feature-settings: 'tnum' 1;
+  }
+  h1,
+  h2,
+  h3,
+  h4 {
+    @apply font-display text-ink;
+    letter-spacing: -0.01em;
+    line-height: 1.15;
+  }
+  :focus-visible {
+    outline: 3px solid #f6d743;
+    outline-offset: 2px;
+    border-radius: 4px;
+  }
+  /* Scroll containers must contain absolutely positioned descendants (e.g. sr-only labels in table headers). */
+  .overflow-x-auto,
+  .overflow-y-auto,
+  .overflow-auto {
+    position: relative;
+  }
+  /* Default grids to one shrinkable column so long content can't widen the page on phones.
+     grid-cols-* utilities (later in the cascade) override this. */
+  .grid {
+    grid-template-columns: minmax(0, 1fr);
+  }
+  ::selection {
+    background: #fdf6cf;
+  }
+}
+
+@layer components {
+  /* Graph paper — only used in the learning workspace and hero. */
+  .graph-paper {
+    background-color: #f4f7f9;
+    background-image:
+      linear-gradient(#e6ecf1 1px, transparent 1px),
+      linear-gradient(90deg, #e6ecf1 1px, transparent 1px);
+    background-size: 24px 24px;
+    background-position: -1px -1px;
+  }
+  .panel {
+    @apply rounded-panel border border-rule bg-sheet;
+  }
+  .label {
+    @apply mb-1.5 block text-sm font-bold text-ink-soft;
+  }
+  .input {
+    @apply block w-full rounded-md border border-rule bg-sheet px-3 py-2 text-ink placeholder:text-ink-muted/70 transition-colors;
+    @apply hover:border-ink-muted/50 focus:border-pen focus:outline-none focus:ring-2 focus:ring-pen/20;
+  }
+  .input[aria-invalid='true'] {
+    @apply border-low focus:ring-low/20;
+  }
+  .highlight {
+    background: linear-gradient(transparent 55%, #f6d743 55%, #f6d743 90%, transparent 90%);
+  }
+  .table-base {
+    @apply w-full text-left text-sm;
+  }
+  .table-base th {
+    @apply border-b border-rule px-3 py-2.5 font-bold text-ink-muted;
+  }
+  .table-base td {
+    @apply border-b border-rule/70 px-3 py-2.5 align-top;
+  }
+  .table-base tbody tr:hover {
+    @apply bg-paper/70;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+  }
+}
+
+@keyframes trace-in {
+  from {
+    transform: scaleY(0.15);
+    opacity: 0.4;
+  }
+  to {
+    transform: scaleY(1);
+    opacity: 1;
+  }
+}
+.trace-cell {
+  transform-origin: bottom;
+  animation: trace-in 0.5s cubic-bezier(0.2, 0.8, 0.2, 1) both;
+}
+@keyframes pulse-dot {
+  0%,
+  100% {
+    opacity: 1;
+  }
+  50% {
+    opacity: 0.35;
+  }
+}
+.live-dot {
+  animation: pulse-dot 1.8s ease-in-out infinite;
+}

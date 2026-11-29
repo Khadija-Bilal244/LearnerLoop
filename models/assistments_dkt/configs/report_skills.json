@@ -1,0 +1,173 @@
+{
+  "source": "Report Table 'six topics and 28 skills' (chapters/gen_skills.tex)",
+  "skills": [
+    {
+      "assistmentsId": 47,
+      "learnerloopId": "sk47",
+      "name": "Converting fractions, decimals and percents",
+      "assistmentsName": "Conversion of Fraction Decimals Percents"
+    },
+    {
+      "assistmentsId": 50,
+      "learnerloopId": "sk50",
+      "name": "Ordering fractions",
+      "assistmentsName": "Ordering Fractions"
+    },
+    {
+      "assistmentsId": 280,
+      "learnerloopId": "sk280",
+      "name": "Adding and subtracting fractions",
+      "assistmentsName": "Addition and Subtraction Fractions"
+    },
+    {
+      "assistmentsId": 67,
+      "learnerloopId": "sk67",
+      "name": "Multiplying fractions",
+      "assistmentsName": "Multiplication Fractions"
+    },
+    {
+      "assistmentsId": 49,
+      "learnerloopId": "sk49",
+      "name": "Ordering decimals",
+      "assistmentsName": "Ordering Positive Decimals"
+    },
+    {
+      "assistmentsId": 70,
+      "learnerloopId": "sk70",
+      "name": "Percent of a number",
+      "assistmentsName": "Percent Of"
+    },
+    {
+      "assistmentsId": 77,
+      "learnerloopId": "sk77",
+      "name": "Finding percents",
+      "assistmentsName": "Finding Percents"
+    },
+    {
+      "assistmentsId": 51,
+      "learnerloopId": "sk51",
+      "name": "Ordering integers",
+      "assistmentsName": "Ordering Integers"
+    },
+    {
+      "assistmentsId": 277,
+      "learnerloopId": "sk277",
+      "name": "Adding and subtracting integers",
+      "assistmentsName": "Addition and Subtraction Integers"
+    },
+    {
+      "assistmentsId": 279,
+      "learnerloopId": "sk279",
+      "name": "Multiplying and dividing integers",
+      "assistmentsName": "Multiplication and Division Integers"
+    },
+    {
+      "assistmentsId": 85,
+      "learnerloopId": "sk85",
+      "name": "Absolute value",
+      "assistmentsName": "Absolute Value"
+    },
+    {
+      "assistmentsId": 81,
+      "learnerloopId": "sk81",
+      "name": "Unit rate",
+      "assistmentsName": "Unit Rate"
+    },
+    {
+      "assistmentsId": 79,
+      "learnerloopId": "sk79",
+      "name": "Proportions",
+      "assistmentsName": "Proportion"
+    },
+    {
+      "assistmentsId": 46,
+      "learnerloopId": "sk46",
+      "name": "Similar figures",
+      "assistmentsName": "Calculations with Similar Figures"
+    },
+    {
+      "assistmentsId": 311,
+      "learnerloopId": "sk311",
+      "name": "Equations (up to two steps)",
+      "assistmentsName": "Equation Solving Two or Fewer Steps"
+    },
+    {
+      "assistmentsId": 312,
+      "learnerloopId": "sk312",
+      "name": "Equations (more than two steps)",
+      "assistmentsName": "Equation Solving More Than Two Steps"
+    },
+    {
+      "assistmentsId": 86,
+      "learnerloopId": "sk86",
+      "name": "Exponents",
+      "assistmentsName": "Exponents"
+    },
+    {
+      "assistmentsId": 92,
+      "learnerloopId": "sk92",
+      "name": "Patterns",
+      "assistmentsName": "Pattern Finding"
+    },
+    {
+      "assistmentsId": 25,
+      "learnerloopId": "sk25",
+      "name": "Complementary and supplementary angles",
+      "assistmentsName": "Complementary and Supplementary Angles"
+    },
+    {
+      "assistmentsId": 297,
+      "learnerloopId": "sk297",
+      "name": "Area of a trapezoid",
+      "assistmentsName": "Area Trapezoid"
+    },
+    {
+      "assistmentsId": 40,
+      "learnerloopId": "sk40",
+      "name": "Circumference",
+      "assistmentsName": "Circumference"
+    },
+    {
+      "assistmentsId": 39,
+      "learnerloopId": "sk39",
+      "name": "Area of a circle",
+      "assistmentsName": "Area Circle"
+    },
+    {
+      "assistmentsId": 27,
+      "learnerloopId": "sk27",
+      "name": "Pythagorean theorem",
+      "assistmentsName": "Pythagorean Theorem"
+    },
+    {
+      "assistmentsId": 10,
+      "learnerloopId": "sk10",
+      "name": "Reading tables",
+      "assistmentsName": "Table"
+    },
+    {
+      "assistmentsId": 12,
+      "learnerloopId": "sk12",
+      "name": "Mean",
+      "assistmentsName": "Mean"
+    },
+    {
+      "assistmentsId": 13,
+      "learnerloopId": "sk13",
+      "name": "Median",
+      "assistmentsName": "Median"
+    },
+    {
+      "assistmentsId": 1,
+      "learnerloopId": "sk1",
+      "name": "Box and whisker plots",
+      "assistmentsName": "Box and Whisker"
+    },
+    {
+      "assistmentsId": 18,
+      "learnerloopId": "sk18",
+      "name": "Probability of a single event",
+      "assistmentsName": "Probability of a Single Event"
+    }
+  ]
+}

@@ -1,0 +1,53 @@
+# Local stack: MongoDB + API. Run:  docker compose up -d --build
+# First run seeds content automatically (idempotent). Demo accounts: SEED_ARGS=--demo docker compose up
+services:
+  mongo:
+    image: mongo:7
+    restart: unless-stopped
+    volumes:
+      - mongo-data:/data/db
+    healthcheck:
+      test: ['CMD', 'mongosh', '--quiet', '--eval', "db.adminCommand('ping')"]
+      interval: 10s
+      timeout: 5s
+      retries: 10
+
+  seed:
+    build: .
+    depends_on:
+      mongo:
+        condition: service_healthy
+    environment:
+      NODE_ENV: development
+      MONGO_URL: mongodb://mongo:27017/learnerloop
+      ADMIN_EMAIL: ${ADMIN_EMAIL:-}
+      ADMIN_PASSWORD: ${ADMIN_PASSWORD:-}
+    command: ['sh', '-c', 'node dist/seed/seed.js ${SEED_ARGS:-}']
+    restart: 'no'
+
+  api:
+    build: .
+    restart: unless-stopped
+    depends_on:
+      mongo:
+        condition: service_healthy
+      seed:
+        condition: service_completed_successfully
+    ports:
+      - '4000:4000'
+    environment:
+      NODE_ENV: production
+      PORT: 4000
+      MONGO_URL: mongodb://mongo:27017/learnerloop
+      JWT_SECRET: ${JWT_SECRET:?Set JWT_SECRET in .env}
+      CORS_ORIGINS: ${CORS_ORIGINS:-http://localhost:5173}
+      COOKIE_SECURE: ${COOKIE_SECURE:-false}
+      DKT_URL: ${DKT_URL:-}
+      ENGAGEMENT_URL: ${ENGAGEMENT_URL:-}
+      TUTOR_PROVIDER: ${TUTOR_PROVIDER:-gemini}
+      TUTOR_API_KEY: ${TUTOR_API_KEY:-}
+      TUTOR_MODEL: ${TUTOR_MODEL:-}
+      TUTOR_BASE_URL: ${TUTOR_BASE_URL:-}
+
+volumes:
+  mongo-data:

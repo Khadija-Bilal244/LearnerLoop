@@ -1,0 +1,29 @@
+skill_idx,skill,n,correct_rate,auc,accuracy
+0,"47 Converting fractions, decimals and percents",2367,0.5991,0.7147,0.6696
+1,50 Ordering fractions,734,0.7875,0.7645,0.8025
+2,280 Adding and subtracting fractions,1690,0.6402,0.8309,0.7959
+3,67 Multiplying fractions,772,0.6632,0.663,0.6788
+4,49 Ordering decimals,838,0.7482,0.7413,0.79
+5,70 Percent of a number,1266,0.5395,0.8082,0.7433
+6,77 Finding percents,1043,0.4497,0.8428,0.7843
+7,51 Ordering integers,474,0.7806,0.7476,0.8059
+8,277 Adding and subtracting integers,1465,0.6137,0.749,0.7215
+9,279 Multiplying and dividing integers,886,0.8126,0.7227,0.8284
+10,85 Absolute value,932,0.7393,0.7631,0.7682
+11,81 Unit rate,341,0.4545,0.7345,0.6657
+12,79 Proportions,1244,0.6383,0.7079,0.6889
+13,46 Similar figures,572,0.7063,0.694,0.7483
+14,311 Equations (up to two steps),3368,0.6375,0.7226,0.7179
+15,312 Equations (more than two steps),1098,0.7505,0.5859,0.7486
+16,86 Exponents,412,0.7112,0.7287,0.7718
+17,92 Patterns,827,0.5514,0.8342,0.792
+18,25 Complementary and supplementary angles,181,0.663,0.7311,0.6906
+19,297 Area of a trapezoid,242,0.7686,0.6121,0.7479
+20,40 Circumference,198,0.6768,0.6443,0.697
+21,39 Area of a circle,135,0.7111,0.5718,0.7111
+22,27 Pythagorean theorem,740,0.6122,0.623,0.6243
+23,10 Reading tables,847,0.7367,0.6956,0.7639
+24,12 Mean,238,0.5084,0.6534,0.6303
+25,13 Median,239,0.523,0.7428,0.7029
+26,1 Box and whisker plots,360,0.7694,0.6506,0.775
+27,18 Probability of a single event,845,0.7101,0.7463,0.7716

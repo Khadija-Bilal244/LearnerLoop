@@ -1,0 +1,44 @@
+# Secrets and local environment files
+.env
+.env.*
+!.env.example
+!.env.*.example
+!.env.mock
+*.pem
+*.key
+*.p12
+*.pfx
+*credentials*.json
+service-account*.json
+
+# Dependencies and generated build output
+node_modules/
+dist/
+build/
+coverage/
+*.log
+
+# Python environments and caches
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# Local databases and OS files
+*.db
+*.sqlite
+*.sqlite3
+.DS_Store
+Thumbs.db
+Desktop.ini
+
+# ML weights and downloaded pretrained models
+*.pt
+*.pth
+*.ckpt
+*.onnx
+*.safetensors
+/models/**/pretrained/

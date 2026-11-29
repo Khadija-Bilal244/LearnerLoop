@@ -1,0 +1,328 @@
+{
+  "checkpoints": [
+    "checkpoints\\binary_tcn_s2.pt"
+  ],
+  "tta": true,
+  "selected_on_validation": true,
+  "member_val_macro_f1": [
+    0.2978545747706606,
+    0.3062750881183994,
+    0.3018493947731895,
+    0.3033047725142887
+  ],
+  "temperatures": [
+    0.9619336652089375
+  ],
+  "frozen_threshold": 0.55,
+  "validation": {
+    "accuracy": 0.8565430370888734,
+    "macro_f1": 0.3062750881183994,
+    "balanced_accuracy": 0.6022880119051026,
+    "quadratic_kappa": 0.2265008832219515,
+    "nll": 0.3734779357910156,
+    "ece": 0.03288584605558005
+  },
+  "validation_at_frozen_threshold": {
+    "threshold": 0.55,
+    "coverage": 0.9706088173547935,
+    "accuracy_on_valid": 0.859408795962509,
+    "macro_f1_on_valid": 0.3006340730606667
+  },
+  "test": {
+    "4_frames": {
+      "all_clips": {
+        "n": 1784,
+        "accuracy": 0.9484304932735426,
+        "macro_f1": 0.2722064309824125,
+        "weighted_f1": 0.9311154519317405,
+        "balanced_accuracy": 0.5311427958833619,
+        "quadratic_kappa": 0.1017513134851139,
+        "nll": 0.250914067029953,
+        "ece": 0.09076912286837538,
+        "majority_class_accuracy": 0.9506726457399103,
+        "per_class": {
+          "very_low": {
+            "precision": 0.375,
+            "recall": 0.06818181818181818,
+            "f1": 0.11538461538461539,
+            "support": 88
+          },
+          "low": {
+            "precision": 0.9536199095022625,
+            "recall": 0.9941037735849056,
+            "f1": 0.9734411085450346,
+            "support": 1696
+          },
+          "high": {
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1": 0.0,
+            "support": 0
+          },
+          "very_high": {
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1": 0.0,
+            "support": 0
+          }
+        },
+        "confusion_matrix": [
+          [
+            6,
+            82,
+            0,
+            0
+          ],
+          [
+            10,
+            1686,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0
+          ]
+        ],
+        "binary_engaged": {
+          "accuracy": 1.0,
+          "balanced_accuracy": null
+        }
+      },
+      "face_clips": {
+        "n": 1671,
+        "accuracy": 0.9521244763614602,
+        "macro_f1": 0.26658099122758006,
+        "weighted_f1": 0.9341273509125477,
+        "balanced_accuracy": 0.5237577864696509,
+        "quadratic_kappa": 0.08116133289343452,
+        "nll": 0.24502108991146088,
+        "ece": 0.08710377991092484,
+        "majority_class_accuracy": 0.9533213644524237,
+        "per_class": {
+          "very_low": {
+            "precision": 0.4,
+            "recall": 0.05128205128205128,
+            "f1": 0.09090909090909091,
+            "support": 78
+          },
+          "low": {
+            "precision": 0.9554485249849488,
+            "recall": 0.9962335216572504,
+            "f1": 0.9754148740012293,
+            "support": 1593
+          },
+          "high": {
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1": 0.0,
+            "support": 0
+          },
+          "very_high": {
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1": 0.0,
+            "support": 0
+          }
+        },
+        "confusion_matrix": [
+          [
+            4,
+            74,
+            0,
+            0
+          ],
+          [
+            6,
+            1587,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0
+          ]
+        ],
+        "binary_engaged": {
+          "accuracy": 1.0,
+          "balanced_accuracy": null
+        }
+      },
+      "no_face_clips": 113,
+      "at_frozen_threshold": {
+        "threshold": 0.55,
+        "coverage": 0.9934171154997008,
+        "accuracy_on_valid": 0.9554216867469879,
+        "macro_f1_on_valid": 0.2686768405670468
+      }
+    },
+    "16_frames": {
+      "all_clips": {
+        "n": 1784,
+        "accuracy": 0.9489910313901345,
+        "macro_f1": 0.28080993284313593,
+        "weighted_f1": 0.9330526828906912,
+        "balanced_accuracy": 0.5422116209262435,
+        "quadratic_kappa": 0.13436846819946247,
+        "nll": 0.24865131080150604,
+        "ece": 0.07479796144326173,
+        "majority_class_accuracy": 0.9506726457399103,
+        "per_class": {
+          "very_low": {
+            "precision": 0.42105263157894735,
+            "recall": 0.09090909090909091,
+            "f1": 0.14953271028037382,
+            "support": 88
+          },
+          "low": {
+            "precision": 0.9546742209631728,
+            "recall": 0.9935141509433962,
+            "f1": 0.9737070210921699,
+            "support": 1696
+          },
+          "high": {
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1": 0.0,
+            "support": 0
+          },
+          "very_high": {
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1": 0.0,
+            "support": 0
+          }
+        },
+        "confusion_matrix": [
+          [
+            8,
+            80,
+            0,
+            0
+          ],
+          [
+            11,
+            1685,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0
+          ]
+        ],
+        "binary_engaged": {
+          "accuracy": 1.0,
+          "balanced_accuracy": null
+        }
+      },
+      "face_clips": {
+        "n": 1671,
+        "accuracy": 0.9521244763614602,
+        "macro_f1": 0.26658099122758006,
+        "weighted_f1": 0.9341273509125477,
+        "balanced_accuracy": 0.5237577864696509,
+        "quadratic_kappa": 0.08116133289343452,
+        "nll": 0.24427662789821625,
+        "ece": 0.0712079756777847,
+        "majority_class_accuracy": 0.9533213644524237,
+        "per_class": {
+          "very_low": {
+            "precision": 0.4,
+            "recall": 0.05128205128205128,
+            "f1": 0.09090909090909091,
+            "support": 78
+          },
+          "low": {
+            "precision": 0.9554485249849488,
+            "recall": 0.9962335216572504,
+            "f1": 0.9754148740012293,
+            "support": 1593
+          },
+          "high": {
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1": 0.0,
+            "support": 0
+          },
+          "very_high": {
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1": 0.0,
+            "support": 0
+          }
+        },
+        "confusion_matrix": [
+          [
+            4,
+            74,
+            0,
+            0
+          ],
+          [
+            6,
+            1587,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0
+          ]
+        ],
+        "binary_engaged": {
+          "accuracy": 1.0,
+          "balanced_accuracy": null
+        }
+      },
+      "no_face_clips": 113,
+      "at_frozen_threshold": {
+        "threshold": 0.55,
+        "coverage": 0.992818671454219,
+        "accuracy_on_valid": 0.9541892706449668,
+        "macro_f1_on_valid": 0.2624212366969158
+      }
+    }
+  },
+  "environment": {
+    "python": "3.12.4",
+    "torch": "2.5.1+cu121",
+    "cuda_available": true,
+    "platform": "Windows-11-10.0.22621-SP0",
+    "cuda": "12.1",
+    "gpu": "NVIDIA RTX A4000",
+    "gpu_count": 1
+  }
+}

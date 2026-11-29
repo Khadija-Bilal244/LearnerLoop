@@ -1,0 +1,391 @@
+{
+  "source": "skill_builder_data_corrected.csv",
+  "sha256": "f22e3fb7872c1784ce93b0f9ebabbe0cbcac4f896fd8b4a11667b9715d77dbdc",
+  "steps": [
+    {
+      "step": "read",
+      "rows": 525534,
+      "students": 4217
+    },
+    {
+      "step": "clean",
+      "rows": 459208,
+      "students": 4163
+    },
+    {
+      "step": "drop_exact_duplicates",
+      "rows": 459208,
+      "students": 4163
+    },
+    {
+      "step": "keep_28_skills",
+      "rows": 240288,
+      "students": 3914
+    },
+    {
+      "step": "one_row_per_attempt",
+      "rows": 192646,
+      "students": 3914
+    },
+    {
+      "step": "min_interactions",
+      "rows": 192126,
+      "students": 3574
+    }
+  ],
+  "skill_check": [
+    {
+      "assistmentsId": 47,
+      "expected": "Conversion of Fraction Decimals Percents",
+      "found": "Conversion of Fraction Decimals Percents",
+      "rows": 20992,
+      "match": true
+    },
+    {
+      "assistmentsId": 50,
+      "expected": "Ordering Fractions",
+      "found": "Ordering Fractions",
+      "rows": 8539,
+      "match": true
+    },
+    {
+      "assistmentsId": 280,
+      "expected": "Addition and Subtraction Fractions",
+      "found": "Addition and Subtraction Fractions",
+      "rows": 11334,
+      "match": true
+    },
+    {
+      "assistmentsId": 67,
+      "expected": "Multiplication Fractions",
+      "found": "Multiplication Fractions",
+      "rows": 5547,
+      "match": true
+    },
+    {
+      "assistmentsId": 49,
+      "expected": "Ordering Positive Decimals",
+      "found": "Ordering Positive Decimals",
+      "rows": 7317,
+      "match": true
+    },
+    {
+      "assistmentsId": 70,
+      "expected": "Percent Of",
+      "found": "Percent Of",
+      "rows": 22931,
+      "match": true
+    },
+    {
+      "assistmentsId": 77,
+      "expected": "Finding Percents",
+      "found": "Finding Percents",
+      "rows": 7694,
+      "match": true
+    },
+    {
+      "assistmentsId": 51,
+      "expected": "Ordering Integers",
+      "found": "Ordering Integers",
+      "rows": 3532,
+      "match": true
+    },
+    {
+      "assistmentsId": 277,
+      "expected": "Addition and Subtraction Integers",
+      "found": "Addition and Subtraction Integers",
+      "rows": 22895,
+      "match": true
+    },
+    {
+      "assistmentsId": 279,
+      "expected": "Multiplication and Division Integers",
+      "found": "Multiplication and Division Integers",
+      "rows": 13159,
+      "match": true
+    },
+    {
+      "assistmentsId": 85,
+      "expected": "Absolute Value",
+      "found": "Absolute Value",
+      "rows": 7217,
+      "match": true
+    },
+    {
+      "assistmentsId": 81,
+      "expected": "Unit Rate",
+      "found": "Unit Rate",
+      "rows": 3315,
+      "match": true
+    },
+    {
+      "assistmentsId": 79,
+      "expected": "Proportion",
+      "found": "Proportion",
+      "rows": 9054,
+      "match": true
+    },
+    {
+      "assistmentsId": 46,
+      "expected": "Calculations with Similar Figures",
+      "found": "Calculations with Similar Figures",
+      "rows": 5574,
+      "match": true
+    },
+    {
+      "assistmentsId": 311,
+      "expected": "Equation Solving Two or Fewer Steps",
+      "found": "Equation Solving Two or Fewer Steps",
+      "rows": 24253,
+      "match": true
+    },
+    {
+      "assistmentsId": 312,
+      "expected": "Equation Solving More Than Two Steps",
+      "found": "Equation Solving More Than Two Steps",
+      "rows": 8115,
+      "match": true
+    },
+    {
+      "assistmentsId": 86,
+      "expected": "Exponents",
+      "found": "Exponents",
+      "rows": 4183,
+      "match": true
+    },
+    {
+      "assistmentsId": 92,
+      "expected": "Pattern Finding",
+      "found": "Pattern Finding ",
+      "rows": 7343,
+      "match": true
+    },
+    {
+      "assistmentsId": 25,
+      "expected": "Complementary and Supplementary Angles",
+      "found": "Complementary and Supplementary Angles",
+      "rows": 1526,
+      "match": true
+    },
+    {
+      "assistmentsId": 297,
+      "expected": "Area Trapezoid",
+      "found": "Area Trapezoid",
+      "rows": 9288,
+      "match": true
+    },
+    {
+      "assistmentsId": 40,
+      "expected": "Circumference",
+      "found": "Circumference ",
+      "rows": 1769,
+      "match": true
+    },
+    {
+      "assistmentsId": 39,
+      "expected": "Area Circle",
+      "found": "Area Circle",
+      "rows": 1149,
+      "match": true
+    },
+    {
+      "assistmentsId": 27,
+      "expected": "Pythagorean Theorem",
+      "found": "Pythagorean Theorem",
+      "rows": 6611,
+      "match": true
+    },
+    {
+      "assistmentsId": 10,
+      "expected": "Table",
+      "found": "Table",
+      "rows": 6834,
+      "match": true
+    },
+    {
+      "assistmentsId": 12,
+      "expected": "Mean",
+      "found": "Mean",
+      "rows": 2939,
+      "match": true
+    },
+    {
+      "assistmentsId": 13,
+      "expected": "Median",
+      "found": "Median",
+      "rows": 5783,
+      "match": true
+    },
+    {
+      "assistmentsId": 1,
+      "expected": "Box and Whisker",
+      "found": "Box and Whisker",
+      "rows": 3957,
+      "match": true
+    },
+    {
+      "assistmentsId": 18,
+      "expected": "Probability of a Single Event",
+      "found": "Probability of a Single Event",
+      "rows": 7438,
+      "match": true
+    }
+  ],
+  "train": {
+    "students": 2501,
+    "interactions": 136891,
+    "correct_rate": 0.6772
+  },
+  "val": {
+    "students": 536,
+    "interactions": 30344,
+    "correct_rate": 0.6661
+  },
+  "test": {
+    "students": 537,
+    "interactions": 24891,
+    "correct_rate": 0.6483
+  },
+  "per_skill": [
+    {
+      "skill_id": 1,
+      "rows": 3928,
+      "correct_rate": 0.7528
+    },
+    {
+      "skill_id": 10,
+      "rows": 6819,
+      "correct_rate": 0.7398
+    },
+    {
+      "skill_id": 12,
+      "rows": 1964,
+      "correct_rate": 0.4572
+    },
+    {
+      "skill_id": 13,
+      "rows": 2009,
+      "correct_rate": 0.5356
+    },
+    {
+      "skill_id": 18,
+      "rows": 6489,
+      "correct_rate": 0.7297
+    },
+    {
+      "skill_id": 25,
+      "rows": 1491,
+      "correct_rate": 0.6854
+    },
+    {
+      "skill_id": 27,
+      "rows": 6600,
+      "correct_rate": 0.6279
+    },
+    {
+      "skill_id": 39,
+      "rows": 1147,
+      "correct_rate": 0.6835
+    },
+    {
+      "skill_id": 40,
+      "rows": 1769,
+      "correct_rate": 0.6868
+    },
+    {
+      "skill_id": 46,
+      "rows": 5568,
+      "correct_rate": 0.6861
+    },
+    {
+      "skill_id": 47,
+      "rows": 18720,
+      "correct_rate": 0.6377
+    },
+    {
+      "skill_id": 49,
+      "rows": 7278,
+      "correct_rate": 0.7484
+    },
+    {
+      "skill_id": 50,
+      "rows": 6116,
+      "correct_rate": 0.8064
+    },
+    {
+      "skill_id": 51,
+      "rows": 3522,
+      "correct_rate": 0.7876
+    },
+    {
+      "skill_id": 67,
+      "rows": 5542,
+      "correct_rate": 0.6588
+    },
+    {
+      "skill_id": 70,
+      "rows": 9444,
+      "correct_rate": 0.595
+    },
+    {
+      "skill_id": 77,
+      "rows": 7684,
+      "correct_rate": 0.5388
+    },
+    {
+      "skill_id": 79,
+      "rows": 9013,
+      "correct_rate": 0.643
+    },
+    {
+      "skill_id": 81,
+      "rows": 3281,
+      "correct_rate": 0.4563
+    },
+    {
+      "skill_id": 85,
+      "rows": 7101,
+      "correct_rate": 0.762
+    },
+    {
+      "skill_id": 86,
+      "rows": 2942,
+      "correct_rate": 0.758
+    },
+    {
+      "skill_id": 92,
+      "rows": 7338,
+      "correct_rate": 0.6
+    },
+    {
+      "skill_id": 277,
+      "rows": 12727,
+      "correct_rate": 0.5994
+    },
+    {
+      "skill_id": 279,
+      "rows": 7054,
+      "correct_rate": 0.7806
+    },
+    {
+      "skill_id": 280,
+      "rows": 11286,
+      "correct_rate": 0.677
+    },
+    {
+      "skill_id": 297,
+      "rows": 2968,
+      "correct_rate": 0.72
+    },
+    {
+      "skill_id": 311,
+      "rows": 24215,
+      "correct_rate": 0.6794
+    },
+    {
+      "skill_id": 312,
+      "rows": 8111,
+      "correct_rate": 0.7586
+    }
+  ]
+}

@@ -1,0 +1,22 @@
+{
+  "train_clips": 5258,
+  "flagged": 525,
+  "flagged_by_class": {
+    "very_low": 0,
+    "low": 33,
+    "high": 206,
+    "very_high": 286
+  },
+  "thresholds": [
+    0.0254,
+    0.1389,
+    0.4188,
+    0.3906
+  ],
+  "oof_accuracy_linear_probe": 0.39330543933054396,
+  "weight": 0.3,
+  "max_fraction": 0.1,
+  "protected_classes": [
+    0
+  ]
+}

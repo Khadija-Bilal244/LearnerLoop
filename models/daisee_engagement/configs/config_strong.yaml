@@ -1,0 +1,24 @@
+# Recommended recipe: everything from configs/config.yaml, plus the improvements below.
+# Load with:  python train.py --config configs/config_strong.yaml
+# Whether each part helps must be confirmed on VALIDATION with scripts/ablation.sh.
+_base: config.yaml
+model:
+  backbone: enet_b0_affectnet    # face-expression pre-training (biggest expected gain)
+  num_classes: 2
+  head: softmax
+train:
+  batch_size: 16
+  num_workers: 4
+  amp: true
+  loss: ce                # Change from 'sce' to standard cross-entropy
+  class_weights: inv_sqrt # Keep this
+  focal_gamma: 2.0
+  gce_q: 0.7
+  sce_alpha: 0.1
+  sce_beta: 1.0
+  label_smoothing: 0.0    # Disable smoothing for binary
+  label_weights: null     # Disable the 4-class cleaning weights
+  ema_decay: 0.999
+  sampler: null
+  select_metric: macro_f1
+  grad_clip: 5.0

@@ -1,0 +1,47 @@
+# DKT on ASSISTments 2009-2010 skill builder, restricted to the 28 LearnerLoop skills.
+seed: 42
+device: auto            # auto | cuda | cpu
+deterministic: true
+
+data:
+  raw_csv: data/raw/skill_builder_data_corrected.csv   # or skill_builder_data.csv
+  encoding: latin-1
+  processed_dir: data/processed
+  skill_map: configs/report_skills.json
+  # Rows for one multi-skill problem appear once per skill (Xiong et al., 2016).
+  # 'first' keeps one row per (user, order_id) and keeps it only if its skill is one of ours;
+  # 'expand' keeps every row whose skill is one of ours (the original DKT setting, inflates AUC).
+  multi_skill: first
+  original_only: false   # true = drop scaffolding questions (original == 0)
+  min_interactions: 3    # students with fewer interactions on our skills are dropped
+  split: {train: 0.7, val: 0.15, test: 0.15}   # by student, never by row
+  max_len: 200           # window length; long sequences are cut into windows
+  stride: 200            # = max_len gives non-overlapping windows
+
+model:
+  name: dkt              # dkt | dkt_plus (adds reconstruction + smoothness terms)
+  hidden_size: 128
+  num_layers: 1
+  dropout: 0.2
+  cell: lstm             # lstm | gru
+  embed: onehot          # onehot (2N input, as in Piech et al.) | embedding
+  embed_dim: 64
+
+train:
+  epochs: 50
+  batch_size: 64
+  lr: 0.001
+  weight_decay: 0.00001
+  grad_clip: 5.0
+  scheduler: plateau     # plateau | cosine | none
+  patience: 6            # early stopping on validation AUC
+  amp: true
+  num_workers: 2
+  lambda_r: 0.0          # DKT+ reconstruction weight (Yeung & Yeung, 2018)
+  lambda_w1: 0.0         # DKT+ L1 smoothness
+  lambda_w2: 0.0         # DKT+ L2 smoothness
+
+output:
+  checkpoint_dir: checkpoints
+  results_dir: results
+  model_version: dkt-1.0.0

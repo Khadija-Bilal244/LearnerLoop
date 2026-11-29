@@ -1,0 +1,56 @@
+{
+  "root": "E:\\23l-3054_LearnerLoop_full_project\\LearnerLoop\\models\\daisee_engagement\\data\\DAiSEE",
+  "splits": {
+    "train": {
+      "label_rows": 5358,
+      "duplicate_label_rows": 0,
+      "invalid_label_rows": 0,
+      "videos_found": 5482,
+      "labels_without_video": 0,
+      "videos_without_label": 124,
+      "clips": 5358,
+      "subjects": 69,
+      "class_counts": {
+        "very_low": 34,
+        "low": 213,
+        "high": 2617,
+        "very_high": 2494
+      }
+    },
+    "val": {
+      "label_rows": 1429,
+      "duplicate_label_rows": 0,
+      "invalid_label_rows": 0,
+      "videos_found": 1720,
+      "labels_without_video": 0,
+      "videos_without_label": 291,
+      "clips": 1429,
+      "subjects": 19,
+      "class_counts": {
+        "very_low": 23,
+        "low": 143,
+        "high": 813,
+        "very_high": 450
+      }
+    },
+    "test": {
+      "label_rows": 1784,
+      "duplicate_label_rows": 0,
+      "invalid_label_rows": 0,
+      "videos_found": 1866,
+      "labels_without_video": 0,
+      "videos_without_label": 82,
+      "clips": 1784,
+      "subjects": 21,
+      "class_counts": {
+        "very_low": 4,
+        "low": 84,
+        "high": 882,
+        "very_high": 814
+      }
+    }
+  },
+  "subjects_in_more_than_one_split": [],
+  "clips_in_more_than_one_split": [],
+  "subject_independent": true
+}
