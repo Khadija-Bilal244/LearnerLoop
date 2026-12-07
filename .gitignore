@@ -1,45 +1,36 @@
-# Secrets and local environment files
+
+# Node dependencies
+**/node_modules/
+
+# Python environments
+**/.venv/
+**/venv/
+**/env/
+
+# Python cache
+**/__pycache__/
+*.py[cod]
+.pytest_cache/
+
+# Environment variables and secrets
 .env
 .env.*
 !.env.example
-!.env.*.example
-!.env.mock
-*.pem
-*.key
-*.p12
-*.pfx
-*credentials*.json
-service-account*.json
 
-# Dependencies and generated build output
-node_modules/
-dist/
-build/
-coverage/
+# Build files
+**/dist/
+**/build/
+
+# Logs and temporary files
 *.log
-
-# Python environments and caches
-.venv/
-venv/
-__pycache__/
-*.py[cod]
-.pytest_cache/
-.mypy_cache/
-.ruff_cache/
-
-# Local databases and OS files
-*.db
-*.sqlite
-*.sqlite3
+*.tmp
 .DS_Store
 Thumbs.db
-Desktop.ini
 
-# ML weights and downloaded pretrained models
+# Jupyter checkpoints
+.ipynb_checkpoints/
+
+# Large trained model files
 *.pt
 *.pth
 *.ckpt
-*.onnx
-*.safetensors
-/models/**/pretrained/*
-!/models/**/pretrained/NOTICE.md
