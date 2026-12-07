@@ -30,7 +30,3 @@ Thumbs.db
 # Jupyter checkpoints
 .ipynb_checkpoints/
 
-# Large trained model files
-*.pt
-*.pth
-*.ckpt
